@@ -39,7 +39,7 @@ tcloud iam workload-identity-federation bootstrap kubernetes \
   --cluster "$CLUSTER_ID" \
   --namespace thalassa-objectstorage-manager \
   --service-account thalassa-objectstorage-manager \
-  --role thalassa:kubernetes:ObjectStorageManager
+  --role objectstorage:ObjectStorageManager
 ```
 
 > Note: the role `thalassa:kubernetes:ObjectStorageManager` may not yet be available for your organisation. Permissions this manager needs:
